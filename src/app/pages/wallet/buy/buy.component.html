@@ -1,0 +1,40 @@
+<div class="min-h-screen bg-gray-900 text-white">
+  <header class="flex items-center p-4 bg-gray-800">
+    <button routerLink="/dashboard">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+    </button>
+    <h1 class="text-xl font-bold text-center flex-grow">Buy USDT</h1>
+  </header>
+  <main class="p-4">
+    <form class="space-y-6">
+      <div>
+        <label for="amount" class="block text-sm font-medium text-gray-400">Amount (USD)</label>
+        <input type="number" id="amount" class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md shadow-sm py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div class="bg-gray-800 p-4 rounded-lg">
+        <h3 class="text-lg font-bold mb-4">Card Details</h3>
+        <div class="space-y-4">
+          <div>
+            <label for="card-number" class="block text-sm font-medium text-gray-400">Card Number</label>
+            <input type="text" id="card-number" value="**** **** **** 1234" disabled class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-3 px-4 text-gray-400">
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="expiry-date" class="block text-sm font-medium text-gray-400">Expiry Date</label>
+              <input type="text" id="expiry-date" value="12/25" disabled class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-3 px-4 text-gray-400">
+            </div>
+            <div>
+              <label for="cvv" class="block text-sm font-medium text-gray-400">CVV</label>
+              <input type="text" id="cvv" value="***" disabled class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-3 px-4 text-gray-400">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <button type="submit" (click)="buy()" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+          Buy Now
+        </button>
+      </div>
+    </form>
+  </main>
+</div>
